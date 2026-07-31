@@ -1,0 +1,37 @@
+जी बिल्कुल! ये लीजिए आपकी वेबसाइट का कोड। आप इसे कॉपी करके अपने GitHub पर बनायी गयी 'index.html' फाइल में पेस्ट कर दें।
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cute Boy MD - Official</title>
+    <style>
+        body {
+            background-color: #ffcccc;
+            color: #333;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        img {
+            max-width: 300px;
+            border-radius: 50%;
+            border: 5px solid #fff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin-top: 20px;
+        }
+        h1 {
+            color: #cc0000;
+        }
+    </style>
+</head>
+<body>
+    <img src="https://i.ibb.co/3kWyN7J/cute-boy-md.jpg" alt="Cute Boy MD Profile Picture">
+    <h1>Cute Boy MD</h1>
+    <p>Welcome to the official platform!</p>
+</body>
+</html>
+
+```
