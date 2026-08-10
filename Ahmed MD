@@ -1,0 +1,44 @@
+  "name": "ahmad-md-board",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "github:WhiskeySockets/Baileys",
+    "express": "^5.1.0",
+    "pino": "^9.7.0"
+  }
+}# AHMAD MD — WhatsApp Pairing Board
+
+This project contains:
+- A mobile-friendly purple VIP board UI
+- AHMAD MD logo
+- WhatsApp number input
+- Pairing-code request UI
+- Copy button
+- Your WhatsApp Channel button
+- Categorized command menu
+- Safe/normal bot command names only
+
+## Important hosting note
+Netlify is suitable for the static `public` UI, but the WhatsApp connection itself needs a persistent Node.js server. Deploy the whole project on a Node-compatible server/host and open its public URL.
+
+## Run locally
+1. Install Node.js 20+.
+2. Run `npm install`
+3. Run `npm start`
+4. Open `http://localhost:3000`
+
+## Pairing
+Enter the international phone number using digits only, for example:
+923XXXXXXXXX
+
+Then in WhatsApp:
+Linked Devices → Link a Device → Link with phone number
+
+The pairing-code mechanism depends on the WhatsApp Web protocol/library and can sometimes fail because of upstream WhatsApp/Baileys changes. If that happens, the board UI is still working, but the backend pairing service needs an updated compatible library.
+
+## Security
+Do not publish session files or share your server's `sessions` directory. The account session is sensitive.
